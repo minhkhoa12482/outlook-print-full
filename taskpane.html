@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>In Full Trang</title>
+  <script src="https://appsforoffice.microsoft.com/lib/1/hosted/office.js"></script>
+  <style>
+    body { font-family: "Segoe UI", Arial, sans-serif; margin: 0; padding: 14px; color: #222; font-size: 14px; }
+    h1 { font-size: 17px; margin: 0 0 6px; }
+    p.note { color: #555; margin: 0 0 14px; line-height: 1.45; }
+    label { display: block; margin: 8px 0; cursor: pointer; }
+    button { width: 100%; padding: 10px; font-size: 15px; border: 0; border-radius: 4px;
+             background: #0f6cbd; color: #fff; cursor: pointer; margin-top: 10px; }
+    button:disabled { background: #9bbbe0; cursor: default; }
+    #status { margin-top: 12px; color: #444; min-height: 20px; line-height: 1.4; }
+    #status.err { color: #b10e1c; }
+  </style>
+</head>
+<body>
+  <h1>In email full trang</h1>
+  <p class="note">Mở email ở chế độ xem trước khi in, tự thu nhỏ cho vừa khổ A4 hoặc A3 để không bị cắt mép.</p>
+
+  <label><input type="checkbox" id="optHeader" checked> In kèm thông tin người gửi, người nhận, ngày</label>
+  <label><input type="checkbox" id="optImages" checked> Hiện ảnh nhúng trong thư</label>
+
+  <button id="btnOpen" disabled>Mở bản xem in</button>
+  <div id="status">Đang tải...</div>
+
+  <script src="taskpane.js"></script>
+</body>
+</html>
